@@ -441,6 +441,7 @@ func DefaultTLSConfig() *tls.Config {
 
 		// https://wiki.mozilla.org/Security/Server_Side_TLS#Modern_compatibility
 		CurvePreferences: []tls.CurveID{
+			tls.X25519MLKEM768,
 			tls.X25519,
 			tls.CurveP256,
 			tls.CurveP384,
